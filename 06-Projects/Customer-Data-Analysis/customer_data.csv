@@ -1,0 +1,11 @@
+CustomerID,Name,Age,Gender,City,PurchaseAmount
+101,Amit,25,Male,Mumbai,5000
+102,Priya,22,Female,Pune,3500
+103,Rahul,30,Male,Nashik,7000
+104,Sneha,27,Female,Mumbai,4500
+105,Neha,24,Female,Pune,6000
+106,Arjun,32,Male,Nashik,8000
+107,Riya,29,Female,Mumbai,5500
+108,Karan,26,Male,Pune,4000
+109,Anjali,23,Female,Nashik,3000
+110,Vikas,35,Male,Mumbai,9000
